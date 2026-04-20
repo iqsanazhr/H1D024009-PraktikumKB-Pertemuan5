@@ -204,7 +204,7 @@ class AplikasiSistemPakar(tk.Tk):
             frame_lain.pack(fill=tk.BOTH, expand=True, padx=20, pady=20)
             
             lbl_lain = tk.Label(frame_lain, text="Kemungkinan Lainnya:", font=("Helvetica", 11, "bold"), bg="#ecf0f1")
-            lbl_lain.pack(anchor="w", mb=5)
+            lbl_lain.pack(anchor="w", pady=(0, 5))
             
             for i in range(1, min(4, len(hasil_diagnosa))):
                 p = hasil_diagnosa[i]
